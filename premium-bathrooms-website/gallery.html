@@ -1,0 +1,745 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bathroom Remodel Gallery | Premium Bathrooms LLC | Minneapolis, MN</title>
+  <meta name="description" content="Browse real bathroom remodel photos by Premium Bathrooms LLC — custom showers, tile work, vanities, LVP flooring, and full renovations across Minneapolis and the Twin Cities metro." />
+  <meta name="keywords" content="local bathroom remodelers, bathroom remodelers near me, bathroom contractors, top rated bathroom remodelers, shower installation near me, shower contractors, minneapolis bathroom remodelers, maple grove bath remodelers, bathroom remodel photos Minneapolis, custom shower gallery Twin Cities, bathroom renovation Champlin, bathroom remodelers Brooklyn Park, shower contractors Ramsey, top rated bathroom remodelers Elk River, bathroom contractors Otsego, shower installation near me Saint Paul, local bathroom remodelers Plymouth, bathroom remodelers Minnetonka, shower contractors Eden Prairie, bathroom contractors Anoka, top rated bathroom remodelers Golden Valley, local bathroom remodelers Rogers" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Premium Bathrooms LLC" />
+  <link rel="canonical" href="https://www.premium-bathrooms.com/gallery.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.premium-bathrooms.com/gallery.html" />
+  <meta property="og:title" content="Bathroom Remodel Gallery | Premium Bathrooms LLC" />
+  <meta property="og:description" content="Real bathroom remodel projects across Minneapolis & Twin Cities. Custom showers, vanities, tile work, and full renovations by Premium Bathrooms LLC." />
+  <meta property="og:image" content="https://www.premium-bathrooms.com/images/luxury-master-bathroom-remodel-minneapolis-mn.jpg" />
+  <meta property="og:site_name" content="Premium Bathrooms LLC" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bathroom Remodel Gallery | Premium Bathrooms LLC" />
+  <meta name="twitter:description" content="Real bathroom remodel projects across Minneapolis & Twin Cities by Premium Bathrooms LLC." />
+  <meta name="twitter:image" content="https://www.premium-bathrooms.com/images/luxury-master-bathroom-remodel-minneapolis-mn.jpg" />
+
+  <!-- Geo -->
+  <meta name="geo.region" content="US-MN" />
+  <meta name="geo.placename" content="Minneapolis, Minnesota" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #1FD4BB;
+      --gold-light: #29E4CB;
+      --dark: #0C1D35;
+      --dark2: #0F2447;
+      --dark3: #152E5A;
+      --mid: #1E3A6A;
+      --white: #FFFFFF;
+      --bg: #F5F7FA;
+      --bg2: #E9EFF5;
+      --bg3: #DCE6EF;
+      --text: #1A1A1A;
+      --text-mid: #444444;
+      --text-muted: #7A8A99;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 80px;
+      background: rgba(245,247,250,0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,0.07);
+      transition: height 0.3s, background 0.3s;
+    }
+    nav.scrolled { height: 64px; background: rgba(245,247,250,0.99); }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .nav-logo img { height: 44px; width: auto; filter: invert(1); }
+    .nav-logo span {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .nav-logo span em {
+      display: block;
+      font-style: normal;
+      color: var(--gold);
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #555;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a.active { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--dark) !important;
+      padding: 10px 22px !important;
+      border-radius: 2px;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--gold-light) !important; color: var(--dark) !important; }
+
+    .nav-phone {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      border: 1.5px solid var(--gold);
+      padding: 8px 16px;
+      border-radius: 2px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-phone:hover { background: var(--gold); color: #fff; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ── MOBILE MENU ── */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      background: var(--white);
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      transform: translateX(100%);
+      transition: transform 0.35s cubic-bezier(0.77,0,0.175,1);
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-close {
+      position: absolute;
+      top: 28px; right: 28px;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .mobile-link {
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .mobile-link:hover { color: var(--gold); }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background: var(--dark2);
+      padding: 140px 5% 70px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .page-header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--dark) 0%, var(--dark2) 100%);
+    }
+    .page-header-content { position: relative; z-index: 1; }
+    .page-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .page-eyebrow::before, .page-eyebrow::after {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.5;
+    }
+    .page-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .page-header h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .page-header p {
+      color: rgba(255,255,255,0.65);
+      font-size: 1rem;
+      max-width: 520px;
+      margin: 0 auto 32px;
+      line-height: 1.7;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .back-link:hover { color: var(--gold); }
+
+    /* ── GALLERY ── */
+    .gallery-page {
+      padding: 60px 5% 100px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+    }
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      background: var(--mid);
+      aspect-ratio: 1;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-item .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.4s;
+    }
+    .gallery-item:hover .overlay { background: rgba(0,0,0,0.38); }
+    .gallery-item .overlay-icon {
+      width: 52px; height: 52px;
+      border: 1.5px solid rgba(255,255,255,0.9);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.4rem;
+      opacity: 0;
+      transform: scale(0.8);
+      transition: opacity 0.3s, transform 0.3s;
+    }
+    .gallery-item:hover .overlay-icon { opacity: 1; transform: scale(1); }
+
+    /* ── LIGHTBOX ── */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,0.97);
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 2px;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px; right: 28px;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 2rem;
+      cursor: pointer;
+      opacity: 0.7;
+      transition: opacity 0.2s;
+      z-index: 10000;
+    }
+    .lightbox-close:hover { opacity: 1; }
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: white;
+      font-size: 2.2rem;
+      width: 54px; height: 54px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+      z-index: 10000;
+    }
+    .lightbox-nav:hover { background: rgba(255,255,255,0.18); }
+    .lightbox-prev { left: 20px; }
+    .lightbox-next { right: 20px; }
+    .lightbox-counter {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: rgba(255,255,255,0.5);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+    }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: var(--dark2);
+      padding: 70px 5%;
+      text-align: center;
+    }
+    .cta-banner h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      color: var(--white);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .cta-banner h2 em { font-style: italic; color: var(--gold); }
+    .cta-banner p {
+      color: rgba(255,255,255,0.6);
+      font-size: 1rem;
+      max-width: 480px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--gold);
+      color: var(--dark);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 16px 32px;
+      border-radius: 2px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark2);
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .footer-main {
+      padding: 70px 5% 50px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+    }
+    .footer-brand img { height: 48px; margin-bottom: 20px; }
+    .footer-brand p {
+      color: rgba(255,255,255,0.55);
+      font-size: 0.85rem;
+      line-height: 1.8;
+      max-width: 280px;
+      margin-bottom: 24px;
+    }
+    .footer-social { display: flex; gap: 12px; }
+    .social-link {
+      width: 38px; height: 38px;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-size: 0.75rem;
+      font-weight: 700;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .social-link:hover { border-color: var(--gold); color: var(--gold); }
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a {
+      color: rgba(255,255,255,0.4);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--gold); }
+    .footer-bottom {
+      padding: 24px 5%;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p {
+      color: rgba(255,255,255,0.35);
+      font-size: 0.78rem;
+    }
+    .footer-bottom a { color: var(--gold); text-decoration: none; }
+
+    /* ── FADE ANIMATIONS ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-main { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-logo img { height: 30px; }
+      .nav-phone { font-size: 0.78rem; padding: 6px 10px; }
+      .hamburger { display: flex; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 3px; }
+      .footer-main { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <img src="images/logo.png" alt="Premium Bathrooms LLC" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#process">Our Process</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="index.html#reviews">Reviews</a></li>
+    <li><a href="schedule.html" class="nav-cta">Plan My Remodel</a></li>
+  </ul>
+  <a href="tel:+16128104046" class="nav-phone">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    (612) 810-4046
+  </a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── MOBILE MENU ── -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html#about" class="mobile-link">About</a>
+  <a href="index.html#services" class="mobile-link">Services</a>
+  <a href="index.html#process" class="mobile-link">Our Process</a>
+  <a href="gallery.html" class="mobile-link" style="color: var(--gold);">Gallery</a>
+  <a href="index.html#reviews" class="mobile-link">Reviews</a>
+  <a href="index.html#contact" class="mobile-link" style="color: var(--gold);">Plan My Remodel</a>
+</div>
+
+<!-- ── PAGE HEADER ── -->
+<div class="page-header">
+  <div class="page-header-content">
+    <div class="page-eyebrow">Our Work</div>
+    <h1>Project <em>Gallery</em></h1>
+    <p>Real projects from real homeowners across the Twin Cities metro. Every photo is our work.</p>
+    <a href="index.html" class="back-link">← Back to Home</a>
+  </div>
+</div>
+
+<!-- ── GALLERY ── -->
+<section class="gallery-page">
+  <div class="gallery-grid">
+    <div class="gallery-item fade-up" onclick="openLightbox(0)"><img src="images/luxury-master-bathroom-remodel-minneapolis-mn.jpg" alt="Luxury master bathroom" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(1)"><img src="images/custom-steam-shower-installation-twin-cities.jpg" alt="Steam shower design" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(2)"><img src="images/bright-master-bathroom-remodel-twin-cities.jpeg" alt="Bright master bathroom" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(3)"><img src="images/custom-shower-remodel-maple-grove-mn.jpg" alt="Custom shower remodel" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(4)"><img src="images/custom-wet-room-design-minneapolis-mn.jpg" alt="Custom wet room" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(5)"><img src="images/black-white-custom-shower-design-twin-cities.jpeg" alt="Black and white shower" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(6)"><img src="images/grid-tile-shower-remodel-minneapolis-mn.jpg" alt="Grid tile shower" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(7)"><img src="images/master-bathroom-renovation-minneapolis-mn.jpg" alt="Master bathroom remodel" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(8)"><img src="images/bathroom-floor-tile-pattern-minneapolis-mn.jpeg" alt="Bathroom floor tile pattern" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(9)"><img src="images/bathtub-shower-combo-remodel-minneapolis.jpg" alt="Bathtub and shower combo" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(10)"><img src="images/herringbone-tile-shower-minneapolis-mn.jpeg" alt="Herringbone tile shower" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(11)"><img src="images/custom-bathroom-vanity-installation-minneapolis.jpg" alt="Custom bathroom vanity" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(12)"><img src="images/grey-bathroom-vanity-remodel-minneapolis.jpg" alt="Grey bathroom vanity" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(13)"><img src="images/hexagon-tile-bathtub-surround-minneapolis-mn.jpg" alt="Hexagon tile bathtub surround" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(14)"><img src="images/custom-tile-shower-installation-minneapolis.jpg" alt="Custom shower design" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(15)"><img src="images/shower-remodel-contractor-twin-cities.jpg" alt="Custom shower remodel" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(16)"><img src="images/luxury-curbless-shower-installation-minneapolis.jpeg" alt="Luxury curbless shower" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(17)"><img src="images/custom-shower-design-minneapolis-mn.jpg" alt="Custom tile shower" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(18)"><img src="images/flexstone-shower-installation-maple-grove-mn.jpg" alt="FlexStone shower surround" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(19)"><img src="images/grey-shower-tile-installation-twin-cities.jpeg" alt="Grey shower tile" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(20)"><img src="images/master-bathroom-arch-detail-minneapolis.jpeg" alt="Master bath with arch detail" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(21)"><img src="images/walnut-bathroom-vanity-installation-minneapolis.jpeg" alt="Custom walnut bathroom vanity" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(22)"><img src="images/custom-bathroom-vanity-maple-grove-mn.jpg" alt="Custom bathroom vanity" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(23)"><img src="images/bathroom-vanity-green-tile-accent-minneapolis.jpg" alt="Vanity with green tile accent" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(24)"><img src="images/lvp-flooring-bathroom-installation-minneapolis.jpeg" alt="LVT flooring in bathroom" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(25)"><img src="images/white-flexstone-tub-shower-surround-mn.jpeg" alt="White FlexStone tub surround" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(26)"><img src="images/bathroom-remodeler-minneapolis-mn.jpg" alt="Bathroom remodel" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(27)"><img src="images/full-bathroom-remodel-twin-cities-mn.jpg" alt="Full bathroom remodel" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(28)"><img src="images/cabin-style-bathroom-vanity-minneapolis.jpg" alt="Cabin style vanity" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(29)"><img src="images/steam-shower-bathroom-remodel-minneapolis.jpg" alt="Steam shower bathroom" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(30)"><img src="images/bathroom-renovation-contractor-minneapolis.jpg" alt="Bathroom remodel project" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(31)"><img src="images/basement-bathroom-remodel-minneapolis-mn.jpg" alt="Basement bathroom remodel Minneapolis MN" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+    <div class="gallery-item fade-up" onclick="openLightbox(32)"><img src="images/custom-master-shower-installation-minneapolis-mn.jpeg" alt="Custom master shower installation Minneapolis MN" loading="lazy" /><div class="overlay"><div class="overlay-icon">+</div></div></div>
+  </div>
+</section>
+
+<!-- ── LIGHTBOX ── -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <button class="lightbox-nav lightbox-prev" onclick="shiftLightbox(-1)">‹</button>
+  <img id="lightboxImg" src="" alt="" />
+  <button class="lightbox-nav lightbox-next" onclick="shiftLightbox(1)">›</button>
+  <div class="lightbox-counter" id="lightboxCounter"></div>
+</div>
+
+<!-- ── CTA BANNER ── -->
+<div class="cta-banner">
+  <h2>Like What You See?<br/>Let's Build <em>Yours.</em></h2>
+  <p>Free in-home estimate with no obligation. We typically respond within 24 hours.</p>
+  <a href="schedule.html" class="btn-primary">
+    <span>I Want Mine to Look Like This</span>
+    <span>→</span>
+  </a>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Premium Bathrooms LLC" />
+      <p>A family-owned bathroom remodeling company serving local homeowners since 2017. Built on referrals. Backed by a 10-year warranty.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/premiumbathroomscorp" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+        <a href="https://www.instagram.com/premiumbathroomscorp" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">ig</a>
+        <a href="https://www.houzz.com/pro/webuser-456977775/__public" class="social-link" aria-label="Houzz" target="_blank" rel="noopener">hz</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="index.html#services">Full Remodels</a></li>
+        <li><a href="index.html#services">Custom Showers</a></li>
+        <li><a href="index.html#services">Tile &amp; Flooring</a></li>
+        <li><a href="index.html#services">Vanity Installs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="index.html#process">Our Process</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="index.html#contact">Get a Free Estimate</a></li>
+        <li><a href="tel:+16128104046">Call Us</a></li>
+        <li><a href="mailto:office@premium-bathrooms.com">Email Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Premium Bathrooms LLC. All rights reserved.</p>
+    <p>Built for <a href="https://www.premium-bathrooms.com">premium-bathrooms.com</a></p>
+  </div>
+</footer>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Hamburger
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.add('open');
+  });
+  document.getElementById('mobileClose').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.remove('open');
+  });
+
+  // Fade animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Lightbox
+  const images = [
+    'images/luxury-master-bathroom-remodel-minneapolis-mn.jpg',
+    'images/custom-steam-shower-installation-twin-cities.jpg',
+    'images/bright-master-bathroom-remodel-twin-cities.jpeg',
+    'images/custom-shower-remodel-maple-grove-mn.jpg',
+    'images/custom-wet-room-design-minneapolis-mn.jpg',
+    'images/black-white-custom-shower-design-twin-cities.jpeg',
+    'images/grid-tile-shower-remodel-minneapolis-mn.jpg',
+    'images/master-bathroom-renovation-minneapolis-mn.jpg',
+    'images/bathroom-floor-tile-pattern-minneapolis-mn.jpeg',
+    'images/bathtub-shower-combo-remodel-minneapolis.jpg',
+    'images/herringbone-tile-shower-minneapolis-mn.jpeg',
+    'images/custom-bathroom-vanity-installation-minneapolis.jpg',
+    'images/grey-bathroom-vanity-remodel-minneapolis.jpg',
+    'images/hexagon-tile-bathtub-surround-minneapolis-mn.jpg',
+    'images/custom-tile-shower-installation-minneapolis.jpg',
+    'images/shower-remodel-contractor-twin-cities.jpg',
+    'images/luxury-curbless-shower-installation-minneapolis.jpeg',
+    'images/custom-shower-design-minneapolis-mn.jpg',
+    'images/flexstone-shower-installation-maple-grove-mn.jpg',
+    'images/grey-shower-tile-installation-twin-cities.jpeg',
+    'images/master-bathroom-arch-detail-minneapolis.jpeg',
+    'images/walnut-bathroom-vanity-installation-minneapolis.jpeg',
+    'images/custom-bathroom-vanity-maple-grove-mn.jpg',
+    'images/bathroom-vanity-green-tile-accent-minneapolis.jpg',
+    'images/lvp-flooring-bathroom-installation-minneapolis.jpeg',
+    'images/white-flexstone-tub-shower-surround-mn.jpeg',
+    'images/bathroom-remodeler-minneapolis-mn.jpg',
+    'images/full-bathroom-remodel-twin-cities-mn.jpg',
+    'images/cabin-style-bathroom-vanity-minneapolis.jpg',
+    'images/steam-shower-bathroom-remodel-minneapolis.jpg',
+    'images/bathroom-renovation-contractor-minneapolis.jpg',
+    'images/basement-bathroom-remodel-minneapolis-mn.jpg',
+    'images/custom-master-shower-installation-minneapolis-mn.jpeg'
+  ];
+  let currentIndex = 0;
+
+  function openLightbox(index) {
+    currentIndex = index;
+    document.getElementById('lightboxImg').src = images[currentIndex];
+    document.getElementById('lightbox').classList.add('open');
+    updateCounter();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function shiftLightbox(dir) {
+    currentIndex = (currentIndex + dir + images.length) % images.length;
+    document.getElementById('lightboxImg').src = images[currentIndex];
+    updateCounter();
+  }
+  function updateCounter() {
+    document.getElementById('lightboxCounter').textContent = (currentIndex + 1) + ' / ' + images.length;
+  }
+  document.getElementById('lightbox').addEventListener('click', (e) => {
+    if (e.target === document.getElementById('lightbox')) closeLightbox();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (!document.getElementById('lightbox').classList.contains('open')) return;
+    if (e.key === 'ArrowRight') shiftLightbox(1);
+    if (e.key === 'ArrowLeft') shiftLightbox(-1);
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+</body>
+</html>
+
+
